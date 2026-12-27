@@ -22,5 +22,5 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: print message
-        uses: echo "Hello world"
+      - name: Print message
+        run: echo "Hello world"
