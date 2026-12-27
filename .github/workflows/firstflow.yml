@@ -18,10 +18,9 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Install requirements
-        run: pip install -r requirements.txt
+  hello:
+    runs-on: ubuntu-latest
 
-      - name: Run agent
-        env:
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-        run: python news_agents.py
+    steps:
+      - name: print message
+        uses: echo "Hello world"
